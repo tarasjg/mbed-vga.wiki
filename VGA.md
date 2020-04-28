@@ -8,4 +8,7 @@ As the electron gun scans across the monitor, the pixel line commands what color
 
 ![pixel line diagram](https://raw.githubusercontent.com/tarasjg/mbed-vga/master/pixel%20line.png)
 
+During the scan, the voltage of the pixel line is varied between 0.7V and 0.0V.  This controls brightness.  Near the end of the line, there is a blanking period.  This is where the horizontal sync pulse occurs.  Almost all modern monitors require the pixel line to be low during this period, but for some older CRT monitors this is not an issue.  
 
+### HSYNC
+As previously mentioned, the horizontal sync pulse occurs during the blanking period of the pixel line.  It does not, however, occur for the duration of the blank period.  HSYNC has specific timing within the blanking period to communicate resolution information and synchronization information - as well as allow the electron gun time to point back at the right side of the screen.  The time in-between the start of the blanking period and the start of the HSYNC active low pulse is called the **front porch** whereas the time following the HSYNC pulse is called the **back porch**.

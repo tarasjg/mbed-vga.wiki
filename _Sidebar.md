@@ -1,2 +1,1 @@
-page 1
-page 2
+* [VGA](https://github.com/tarasjg/mbed-vga/wiki/VGA)

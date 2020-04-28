@@ -19,3 +19,6 @@ For the case of 640x480 60Hz, the front porch is 16 pixels long, the HSYNC pulse
 VSYNC operates similarly as HSYNC, but since it occurs at the end of the frame, it in defined by line time rather than pixel time.  For the case of 640x480 60Hz, the front porch is 10 lines, VSYNC pulse is 2 lines, and the back porch is 33 lines.  Or rather, 0.31ms, 0.064ms, and 1.05ms.
 
 ### The Big Picture
+![](https://raw.githubusercontent.com/tarasjg/mbed-vga/master/big%20picture%20display.jpg)
+
+Diagrams courtesy of Scott Larson of the DigiKey eewiki.

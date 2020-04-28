@@ -11,4 +11,11 @@ As the electron gun scans across the monitor, the pixel line commands what color
 During the scan, the voltage of the pixel line is varied between 0.7V and 0.0V.  This controls brightness.  Near the end of the line, there is a blanking period.  This is where the horizontal sync pulse occurs.  Almost all modern monitors require the pixel line to be low during this period, but for some older CRT monitors this is not an issue.  
 
 ### HSYNC
-As previously mentioned, the horizontal sync pulse occurs during the blanking period of the pixel line.  It does not, however, occur for the duration of the blank period.  HSYNC has specific timing within the blanking period to communicate resolution information and synchronization information - as well as allow the electron gun time to point back at the right side of the screen.  The time in-between the start of the blanking period and the start of the HSYNC active low pulse is called the **front porch** whereas the time following the HSYNC pulse is called the **back porch**.
+As previously mentioned, the horizontal sync pulse occurs during the blanking period of the pixel line.  It does not, however, occur for the duration of the blank period.  HSYNC has specific timing within the blanking period to communicate resolution information and synchronization information - as well as allow the electron gun time to point back at the right side of the screen.  The time in-between the start of the blanking period and the start of the HSYNC active low pulse is called the **front porch** whereas the time following the HSYNC pulse is called the **back porch**.  Consider the diagram below:
+![hsync line diagram](https://raw.githubusercontent.com/tarasjg/mbed-vga/master/hsync%20line.png)
+For the case of 640x480 60Hz, the front porch is 16 pixels long, the HSYNC pulse is 96 pixels long, and the back porch is 48 pixels long.  This corresponds to 0.62us, 3.81us, and 1.91us, respectively.  
+
+### VSYNC
+VSYNC operates similarly as HSYNC, but since it occurs at the end of the frame, it in defined by line time rather than pixel time.  For the case of 640x480 60Hz, the front porch is 10 lines, VSYNC pulse is 2 lines, and the back porch is 33 lines.  Or rather, 0.31ms, 0.064ms, and 1.05ms.
+
+### The Big Picture

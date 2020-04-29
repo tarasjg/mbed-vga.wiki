@@ -2,6 +2,7 @@
 * [VGA](https://github.com/tarasjg/mbed-vga/wiki/VGA)
 
 [MBED Implementation](https://github.com/tarasjg/mbed-vga/wiki/Implementation-on-the-LPC1768-MBED)
+* [Clock Config](https://github.com/tarasjg/mbed-vga/wiki/Reconfiguring-the-LPC1768-Main-PLL)
 * [HSYNC](https://github.com/tarasjg/mbed-vga/wiki/HSYNC---LPC1768-double-ended-PWM-control)
 * [VSYNC](https://github.com/tarasjg/mbed-vga/wiki/VSYNC---LPC1768-Timers)
 * [Pixel](https://github.com/tarasjg/mbed-vga/wiki/Pixel---LPC1768-DMA-and-I2S)

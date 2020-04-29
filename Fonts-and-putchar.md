@@ -6,7 +6,13 @@
 ![](https://github.com/tarasjg/mbed-vga/blob/master/pin%20out.png)
 
 *VGA monitor is display text by using pixel by pixel method. By organizing the output signal to the alphabet using a Mbed library, we can display a text message on the monitor. 
+(below is an example of display text library in the file of vga_font.h)
+![](https://github.com/tarasjg/mbed-vga/blob/master/text%20example.png)
+
+* connect between Mbed and VGA, first, we connect a 330 Ohms resistor between Red, Green, Blue signal altogether, and P5 on the Mbed (a larger resistor value will make the brightness lower). second, we connected the Ground pin of the HSync and VSync to the Ground on the Mbed. lastly, we connect the HSysnc to P25, and VSysnc to P8.
  (the connection between the Mbed and VGA cable using the pinout below)
 ![](https://github.com/tarasjg/mbed-vga/blob/master/VGA-mbed.png)
 
-* Once everything is set up, use function vga_putchar can display the full character set available, see below picture for code and a demo video showing how it works on the Mbed with all available character displays.
+* Once everything is set up, use function vga_putchar can display the full character set available, (see below picture for code and a demo video showing how it works on the Mbed with all available character displays.
+![](https://github.com/tarasjg/mbed-vga/blob/master/character%20bank-main.png)
+

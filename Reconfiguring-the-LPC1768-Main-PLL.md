@@ -48,3 +48,5 @@ void init_main_pll() {
     LPC_SC -> PLL0CON = 0x00000003; main_pll_feed();
 }
 ```
+
+This clock initialization step permits a CCLK/4 of 25MHz, which aligns the I2S bitstream to the VGA specification.

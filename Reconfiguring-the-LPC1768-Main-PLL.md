@@ -9,7 +9,7 @@ The bits, when written to a PCKLSELx register, define the peripheral clock.  The
 
 ![](https://raw.githubusercontent.com/tarasjg/mbed-vga/master/clock%20diagram.png)
 
-To remedy this, the main PLL (PLL0) is reconfigured to 100MHz.  This is done by running a PLL initialization routine that reconfigured the N and M divider values of PLL0 to realign on 100MHz.  PLL0 operation is shown in the figure below.
+To remedy this, the main PLL (PLL0) is reconfigured to 100MHz.  This is done by running a PLL initialization routine that reconfigures the N and M divider values of PLL0 to realign on 100MHz.  PLL0 operation is shown in the figure below.
 
 ![](https://raw.githubusercontent.com/tarasjg/mbed-vga/master/pll0.png)
 

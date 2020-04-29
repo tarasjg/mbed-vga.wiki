@@ -6,7 +6,7 @@
 
 For Project File Descriptions, please refer to the README.
 
-Parts List:
+### Parts List:
 * MBED LPC1768
 * 330 Ohm resistors
 * Pin jumpers
@@ -16,9 +16,13 @@ Optional Parts:
 * [DB15 Female Breakout Board](https://www.mouser.com/new/gravitech/gravitech-db15-vga-breakout-board/)
 * [Lattice Semiconductor iCE40 FPGA Dev Board](https://www.latticesemi.com/icestick)
 
-Project schematic:
+### Project schematic:
 Since the project is mainly software with direct connection to a VGA cable, a schematic in not provided (just plug it in).  Pinouts are provided in the software documentation.  For direct line cable hook-up, please refer to the image below:
 
+![](https://raw.githubusercontent.com/tarasjg/mbed-vga/master/vga%20pinout.gif)
 
+
+
+# MBED and FPGA Outputs:
 <img src="https://raw.githubusercontent.com/tarasjg/mbed-vga/master/Image%20from%20iOS.jpg" width="400">
 <img src="https://raw.githubusercontent.com/tarasjg/mbed-vga/master/fpga%20test.jpg" width="400">

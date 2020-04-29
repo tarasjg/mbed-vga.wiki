@@ -13,7 +13,7 @@ To remedy this, the main PLL (PLL0) is reconfigured to 100MHz.  This is done by 
 
 ![](https://raw.githubusercontent.com/tarasjg/mbed-vga/master/pll0.png)
 
-The N and M values were written to the PLL0 Control Register and the PLL0 Configuration Register, and asserted at each step using the PLL0 Feed Register.  After values were set, the routine waits for the read-only PLL0 Status Register to signal that the PLL has been substantiated and then connected the PLL0 to the system.
+The N and M values were written to the PLL0 Control Register and the PLL0 Configuration Register, and asserted at each step using the PLL0 Feed Register.  After the values were set, the routine waits for the read-only PLL0 Status Register to signal that the PLL has been substantiated and then connects the PLL0 to the system.
 
 ```
 //assert PLL0CFG and PLL0CON regs
@@ -49,4 +49,4 @@ void init_main_pll() {
 }
 ```
 
-This clock initialization step permits a CCLK/4 of 25MHz, which aligns the I2S bitstream to the VGA specification.
+This clock initialization step permits a CCLK/4 of 25MHz, which aligns the I2S bitstream to the VGA specification.  More details can be found in Chapter 4, Section 5 of the [LPC1768 User Manual](https://www.nxp.com/docs/en/user-guide/UM10360.pdf).

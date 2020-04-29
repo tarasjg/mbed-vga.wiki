@@ -22,4 +22,6 @@
 ![](https://github.com/tarasjg/mbed-vga/blob/master/string-main.png)
 (here is the demo video of display a string on monitor by Mbed via VGA)
 [uploaded Youtube video of display string using VGA ](https://www.youtube.com/watch?v=vPRZboT92-I&feature=youtu.be)
-
+[demo program zip file ](https://github.com/tarasjg/mbed-vga/blob/master/VGA_PROJECT_zip_lpc1768.zip)
+[compiled Mbed LPC1768 file ](https://github.com/tarasjg/mbed-vga/blob/master/VGA_PROJECT.LPC1768.bin)
+[fastlib (VGA library credit to Ivo van Poorten) ](https://os.mbed.com/users/Ivop/code/fastlib/)

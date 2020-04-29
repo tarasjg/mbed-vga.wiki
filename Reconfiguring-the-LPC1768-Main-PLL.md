@@ -15,7 +15,8 @@ To remedy this, the main PLL (PLL0) is reconfigured to 100MHz.  This is done by 
 
 The N and M values were written to the PLL0 Control Register and the PLL0 Configuration Register, and asserted at each step using the PLL0 Feed Register.  After values were set, the routine waits for the read-only PLL0 Status Register to signal that the PLL has been substantiated and then connected the PLL0 to the system.
 
-`//assert PLL0CFG and PLL0CON regs
+`
+//assert PLL0CFG and PLL0CON regs
 void main_pll_feed() {
     __disable_irq();
     LPC_SC -> PLL0FEED = 0x000000aa;
@@ -45,4 +46,5 @@ void init_main_pll() {
     while (LPC_SC -> PLL0STAT&0x04000000==0);
     // connect
     LPC_SC -> PLL0CON = 0x00000003; main_pll_feed();
-}`
+}
+`

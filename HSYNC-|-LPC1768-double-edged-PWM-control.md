@@ -45,4 +45,8 @@ void hsync_enable() {
 This routine was validated with an Agilent 54622D:
 
 ![](https://raw.githubusercontent.com/tarasjg/mbed-vga/master/multi%20hsync.jpg)
+![](https://raw.githubusercontent.com/tarasjg/mbed-vga/master/low%20time%20measurement.jpg)
+
+The low time (pictured) as well as the front, back, and overall line time was measured and verified to be very close to the VGA specification.
+
 

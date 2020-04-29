@@ -1,6 +1,7 @@
-*
 
 * VGA has a total of 15 pins. for this project, we combine Red, Green, Blue signal to a single Mbed pin(p5). this way it will be able to display white text on the screen. (picture below of combination of RGB and VGA connector pinout).
+
+
 ![](https://github.com/tarasjg/mbed-vga/blob/master/RGB.png)
 ![](https://github.com/tarasjg/mbed-vga/blob/master/pin%20out.png)
 

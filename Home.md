@@ -1,4 +1,6 @@
-Welcome to the mbed-vga wiki!
+# MBED VGA
+## John Tarasidis and Jixin Zheng
+### ECE 4180 Spring '20 Final Project
 
-![MBED solid color disply test](https://raw.githubusercontent.com/tarasjg/mbed-vga/master/Image%20from%20iOS.jpg)
+
 <img src="https://raw.githubusercontent.com/tarasjg/mbed-vga/master/Image%20from%20iOS.jpg" width="400">

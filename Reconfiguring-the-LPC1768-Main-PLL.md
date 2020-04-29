@@ -5,7 +5,7 @@ Out of the box, the LPC1768 has an internal clock speed of 96MHz (CCLK or PLL0).
 * 10 -> PCLK = CCLK/2
 * 11 -> PCLK = CCLK/8
 
-The bits, when written to a PCKLSELx register, define the peripheral clock.  The I2S peripheral does not have a prescaler (some peripherals feature a 32 bit prescaler) but it must operate at ~25MHz.  CCLK/4 out of the box is 24MHz, which won't work.
+These bits, when written to a PCKLSELx register, define the peripheral clock.  The I2S peripheral does not have a prescaler (some peripherals feature a 32 bit prescaler) but it must operate at ~25MHz.  CCLK/4 out of the box is 24MHz, which won't work.
 
 ![](https://raw.githubusercontent.com/tarasjg/mbed-vga/master/clock%20diagram.png)
 

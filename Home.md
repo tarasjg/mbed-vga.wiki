@@ -11,6 +11,7 @@ Parts List:
 * 330 Ohm resistors
 * Pin jumpers
 * VGA compatible monitor with cable
+
 Optional Parts:
 * [DB15 Female Breakout Board](https://www.mouser.com/new/gravitech/gravitech-db15-vga-breakout-board/)
 * [Lattice Semiconductor iCE40 FPGA Dev Board](https://www.latticesemi.com/icestick)

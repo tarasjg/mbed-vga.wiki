@@ -42,4 +42,7 @@ void hsync_enable() {
     LPC_PWM1 -> TCR |= 8;
 }
 ```
+This routine was validated with an Agilent 54622D:
+
+![](https://raw.githubusercontent.com/tarasjg/mbed-vga/master/multi%20hsync.jpg)
 

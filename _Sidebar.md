@@ -10,3 +10,4 @@
 * [Results and Demo](https://github.com/tarasjg/mbed-vga/wiki/MBED-VGA-Results)
 
 [FPGA Implementation](https://github.com/tarasjg/mbed-vga/wiki/Verilog-Implementation-for-the-iCE50HX1k)
+* [Results and Demo](https://github.com/tarasjg/mbed-vga/wiki/FPGA-Results)

@@ -15,4 +15,11 @@
 
 * Once everything is set up, use function vga_putchar can display the full character set available, (see below picture for code and a demo video showing how it works on the Mbed with all available character displays.
 ![](https://github.com/tarasjg/mbed-vga/blob/master/character%20bank-main.png)
+[VGA demo for full character set [upload Youtube video]](https://www.youtube.com/watch?v=vrTxMpu9X_8&feature=youtu.be)
+
+* using the vga_putstring, it can set the x,y location, string, and color for the text. however, since the RGB was connected to one output, the VGA is only able to display WHITE. 
+(below is an example code that display an string with color WHITE)
+![](https://github.com/tarasjg/mbed-vga/blob/master/string-main.png)
+(here is the demo video of display a string on monitor by Mbed via VGA)
+[uploaded Youtube video of display string using VGA ](https://www.youtube.com/watch?v=vPRZboT92-I&feature=youtu.be)
 
